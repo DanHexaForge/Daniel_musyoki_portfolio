@@ -3,6 +3,13 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
+import FeaturedProject from "@/components/FeaturedProject";
+import Projects from "@/components/ProjectCard";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+import TechStack from "@/components/Techstack";
+import Loading from "./loading";
+
 
 export default function Home() {
   return (
@@ -13,8 +20,14 @@ export default function Home() {
         <Hero />
         <About />
         <Skills />
+        <FeaturedProject />
         <Experience />
+        <Projects />
+        <Contact />
+        <Footer />  
+        <TechStack />
       </main>
+      
     </>
   );
 }
