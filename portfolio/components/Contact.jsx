@@ -94,10 +94,10 @@ export default function Contact() {
                     </p>
 
                     <a
-                      href="mailto:danielmusyoki48@gmail.com"
+                      href="mailto:danielmusyoki@danrow.tech"
                       className="text-lg text-emerald-400 hover:underline"
                     >
-                 danielmusyoki48@gmail.com
+                 danielmusyoki@danrow.tech
                     </a>
                   </div>
 
