@@ -39,7 +39,7 @@ const screenshots = [
   {
     title: "Dashboard",
     description: "Real-time monitoring overview",
-    src: "/projects/monitorx/dashboard.png",
+    src: "/projects/monitorx/dashboard-overview.png",
   },
   {
     title: "Live Metrics",
