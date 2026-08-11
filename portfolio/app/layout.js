@@ -69,6 +69,48 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Person",
+
+      name: "Daniel Musyoki",
+
+      url: "https://danrow.tech",
+
+      image: "https://danrow.tech/og-image.png",
+
+      jobTitle: "Software Engineer",
+
+      description:
+        "Software Engineer building production SaaS platforms, cloud-native systems, monitoring infrastructure and scalable web applications.",
+
+      sameAs: [
+        "https://github.com/DanHexaForge",
+        "https://linkedin.com/in/daniel-wambua-067653142/"
+      ],
+
+      knowsAbout: [
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "DevOps",
+        "CI/CD",
+        "Cloud Native",
+        "SaaS",
+        "Infrastructure Monitoring",
+      ],
+    }),
+  }}
+/>
       <body>{children}</body>
       <script defer src="https://www.thunderbolt.com/gateway/api/v1/thunderbolt-ui/embed.js"></script>
     </html>
