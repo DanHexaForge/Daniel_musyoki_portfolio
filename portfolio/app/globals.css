@@ -41,3 +41,20 @@ section {
   background: #10b981;
   color: black;
 }
+::selection {
+  background: rgb(16 185 129 / 0.25);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid rgb(52 211 153);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -83,13 +83,35 @@ export default function Hero() {
             </a>
 
             <a
-              href="resume.pdf"
+              href="Daniel_musyoki_devops_resume.pdf"
               className="rounded-full border border-zinc-800 px-8 py-4 transition-all duration-300 hover:border-white"
             >
               Download CV
             </a>
 
           </div>
+          <motion.a
+  href="/resume/daniel-musyoki-resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  whileHover={{ scale: 1.05, y: -2 }}
+  whileTap={{ scale: 0.96 }}
+  className="
+    rounded-full
+    border
+    border-zinc-700
+    px-7
+    py-3
+    font-semibold
+    text-zinc-200
+    transition-all
+    duration-300
+    hover:border-emerald-400
+    hover:text-emerald-400
+  "
+>
+  View Resume
+</motion.a>
 
           {/* Quick Stats */}
 

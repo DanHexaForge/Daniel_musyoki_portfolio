@@ -9,6 +9,8 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import TechStack from "@/components/Techstack";
 import Loading from "./loading";
+import MonitorXArchitecture from "@/components/MonitorXArchitecture";
+import CICD from "@/components/CICD";
 
 
 export default function Home() {
@@ -21,6 +23,8 @@ export default function Home() {
         <About />
         <Skills />
         <FeaturedProject />
+        <MonitorXArchitecture />
+        <CICD />
         <Experience />
         <Projects />
         <Contact />
